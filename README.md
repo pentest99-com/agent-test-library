@@ -1,6 +1,6 @@
 # Agent Test Pack
 
-**Discover agents in your code → generate test cases → package a shareable zip.**
+**Discover agents in your code → generate test cases → package a shareable zip  → go to [https://pentest99.com](https://pentest99.com) and upload it to run penetration tests ** 
 
 This is a consumable test-case library plus a small service/CLI. It does **not** run the tests against live agents — that stays in your application. It only produces the definitions your runner loads.
 
